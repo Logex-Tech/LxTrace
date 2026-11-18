@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "LXT_Vendor_Pango") (type "KiCad") (uri "${KIPRJMOD}/../libs/LXT_Vendor_Pango.kicad_sym") (options "") (descr ""))
+	(lib (name "LXT_Vendor_WCH") (type "KiCad") (uri "${KIPRJMOD}/../libs/LXT_Vendor_WCH.kicad_sym") (options "") (descr ""))
+)
